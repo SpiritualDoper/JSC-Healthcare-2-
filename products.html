@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products | JGS Healthcare</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="main-nav" class="scrolled">
+        <div class="container">
+            <div class="logo">
+                <img src="assets/logo.png" alt="JGS Healthcare Logo" style="height: 50px;">
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary">Inquire Now</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="career-hero">
+        <div class="container">
+            <h1>Our Product Range</h1>
+            <p>Premium Ayurvedic and Consumer Healthcare Solutions</p>
+        </div>
+    </header>
+
+    <!-- Products Section -->
+    <section style="padding: 80px 0;">
+        <div class="container">
+            <div class="product-filters">
+                <button class="filter-btn active" data-filter="all">All Products</button>
+                <button class="filter-btn" data-filter="healthcare">Healthcare</button>
+                <button class="filter-btn" data-filter="personal">Personal Care</button>
+                <button class="filter-btn" data-filter="nutrition">Nutrition</button>
+                <button class="filter-btn" data-filter="baby">Baby Care</button>
+            </div>
+
+            <div class="product-grid" id="product-grid">
+                <!-- Healthcare -->
+                <div class="product-card" data-category="healthcare">
+                    <img src="assets/oils.png" alt="B-Fresh Churna" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div class="product-info">
+                        <span class="tag" style="background: var(--accent-green); color: var(--primary); margin-bottom: 10px;">Healthcare</span>
+                        <h3>B-Fresh Churna</h3>
+                        <p>Specialized for constipation and stomach related problems. Our flagship digestive solution.</p>
+                        <div class="product-actions">
+                            <a href="https://wa.me/919461308346?text=I%20am%20interested%20in%20B-Fresh%20Churna" class="btn btn-enquiry btn-whatsapp">
+                                <i class="fab fa-whatsapp"></i> Enquiry
+                            </a>
+                            <a href="mailto:info@jgshealthcare.com?subject=Enquiry%20for%20B-Fresh%20Churna" class="btn btn-enquiry btn-mail">
+                                <i class="fas fa-envelope"></i> Email
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="healthcare">
+                    <img src="assets/hero.png" alt="Ayurvedic Liver Tonic" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div class="product-info">
+                        <span class="tag" style="background: var(--accent-green); color: var(--primary); margin-bottom: 10px;">Healthcare</span>
+                        <h3>Ayurvedic Liver Tonic</h3>
+                        <p>A natural formulation to support liver function and digestive health.</p>
+                        <div class="product-actions">
+                            <a href="https://wa.me/919461308346?text=I%20am%20interested%20in%20Ayurvedic%20Liver%20Tonic" class="btn btn-enquiry btn-whatsapp">
+                                <i class="fab fa-whatsapp"></i> Enquiry
+                            </a>
+                            <a href="mailto:info@jgshealthcare.com?subject=Enquiry%20for%20Liver%20Tonic" class="btn btn-enquiry btn-mail">
+                                <i class="fas fa-envelope"></i> Email
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Personal Care -->
+                <div class="product-card" data-category="personal">
+                    <img src="assets/therapy.png" alt="JGS Fego Hair Oil" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div class="product-info">
+                        <span class="tag" style="background: var(--accent-green); color: var(--primary); margin-bottom: 10px;">Personal Care</span>
+                        <h3>JGS Fego Hair Oil</h3>
+                        <p>Enriched with herbal extracts for strong, healthy, and shiny hair.</p>
+                        <div class="product-actions">
+                            <a href="https://wa.me/919461308346?text=I%20am%20interested%20in%20JGS%20Fego%20Hair%20Oil" class="btn btn-enquiry btn-whatsapp">
+                                <i class="fab fa-whatsapp"></i> Enquiry
+                            </a>
+                            <a href="mailto:info@jgshealthcare.com?subject=Enquiry%20for%20Hair%20Oil" class="btn btn-enquiry btn-mail">
+                                <i class="fas fa-envelope"></i> Email
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nutrition -->
+                <div class="product-card" data-category="nutrition">
+                    <img src="assets/oils.png" alt="Health Gain Capsules" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div class="product-info">
+                        <span class="tag" style="background: var(--accent-green); color: var(--primary); margin-bottom: 10px;">Nutrition</span>
+                        <h3>Health Gain Capsules</h3>
+                        <p>Ayurvedic health supplements to boost energy and overall vitality.</p>
+                        <div class="product-actions">
+                            <a href="https://wa.me/919461308346?text=I%20am%20interested%20in%20Health%20Gain%20Capsules" class="btn btn-enquiry btn-whatsapp">
+                                <i class="fab fa-whatsapp"></i> Enquiry
+                            </a>
+                            <a href="mailto:info@jgshealthcare.com?subject=Enquiry%20for%20Health%20Gain" class="btn btn-enquiry btn-mail">
+                                <i class="fas fa-envelope"></i> Email
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Info -->
+    <section class="legacy-section" style="padding: 60px 0;">
+        <div class="container text-center">
+            <h3>How to Buy</h3>
+            <p>Call our helpline: <strong>+91 9461308346</strong> or Email us at <strong>info@jgshealthcare.com</strong></p>
+            <div class="stat-links" style="justify-content: center; margin-top: 20px;">
+                <span>Free delivery above ₹300</span>
+                <span>COD Available</span>
+                <span>3–5 Days Delivery</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="assets/logo-white.png" alt="JGS Healthcare" style="height: 50px; margin-bottom: 20px;">
+                    <p>Providing traditional health care products manufactured using modern techniques and continual quality improvement.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About JGS</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Corporate</h4>
+                    <ul>
+                        <li><a href="about.html#quality">Quality Policy</a></li>
+                        <li><a href="about.html#milestones">Milestones</a></li>
+                        <li><a href="career.html">Careers</a></li>
+                        <li><a href="about.html#innovation">Innovation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +91 (0141) 2175116</li>
+                        <li><i class="fas fa-envelope"></i> info@jgshealthcare.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Film Colony, Jaipur</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 JGS Healthcare Pvt. Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple filtering logic
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const products = document.querySelectorAll('.product-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                const filter = btn.dataset.filter;
+                products.forEach(p => {
+                    if (filter === 'all' || p.dataset.category === filter) {
+                        p.style.display = 'block';
+                    } else {
+                        p.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
